@@ -1,6 +1,6 @@
 public class ArrayOfName {
     public static void main(String[] args) {
-        char array[]= {'A','m','r','u','t','h','a'};
+        char array[]= {'A','m','m','u'};
 
         System.out.println();
         System.out.println(array);
